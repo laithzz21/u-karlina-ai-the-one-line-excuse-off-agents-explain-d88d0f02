@@ -1,0 +1,1 @@
+The migration inherited a stale DATABASE_URL from staging, so production politely emptied itself; the logs, at least, are immaculate.
